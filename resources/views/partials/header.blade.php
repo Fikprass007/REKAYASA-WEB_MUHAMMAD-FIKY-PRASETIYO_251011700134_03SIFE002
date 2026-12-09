@@ -9,6 +9,7 @@
             <a class="font-semibold text-sky-700 hover:text-blue-600" href="{{ url('/about') }}">About Us</a>
             <a class="font-semibold text-sky-700 hover:text-blue-600" href="{{ url('/collection') }}">Collection</a>
             <a class="font-semibold text-sky-700 hover:text-blue-600" href="{{ url('/contact') }}">Contact Us</a>
+            <a class="font-semibold text-sky-700 hover:text-blue-600" href="{{ route('admin.dashboard') }}">Admin</a>
         </div>
     </nav>
 </div>

@@ -2,14 +2,17 @@
 
 namespace App\Models;
 
+use Database\Factories\CollectionFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-class collection extends Model
+class Collection extends Model
 {
+    /** @use HasFactory<CollectionFactory> */
     use HasFactory;
 
     protected $table = 'collections';
+
     protected $fillable = [
         'title',
         'creator',
@@ -18,4 +21,14 @@ class collection extends Model
         'collection',
         'description',
     ];
+
+    /**
+     * @return array<string, string>
+     */
+    protected function casts(): array
+    {
+        return [
+            'price_eth' => 'decimal:4',
+        ];
+    }
 }
